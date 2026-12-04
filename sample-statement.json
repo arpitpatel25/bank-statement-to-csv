@@ -1,0 +1,891 @@
+{
+  "data": {
+    "bank": "Riverstone Community Bank",
+    "account_holder": "Sam Example",
+    "account_number": "****4417",
+    "period_start": "2026-03-01",
+    "period_end": "2026-03-31",
+    "currency": "USD",
+    "opening_balance": 2450.0,
+    "closing_balance": 3704.61,
+    "transactions": [
+      {
+        "date": "2026-03-02",
+        "description": "Card payment CORNER GROCERY",
+        "money_out": 64.2,
+        "money_in": null,
+        "balance": 2385.8
+      },
+      {
+        "date": "2026-03-03",
+        "description": "Salary BLUE HERON DESIGN LTD",
+        "money_out": null,
+        "money_in": 3200.0,
+        "balance": 5585.8
+      },
+      {
+        "date": "2026-03-05",
+        "description": "Direct debit CITY WATER",
+        "money_out": 38.75,
+        "money_in": null,
+        "balance": 5547.05
+      },
+      {
+        "date": "2026-03-07",
+        "description": "Transfer to savings",
+        "money_out": 500.0,
+        "money_in": null,
+        "balance": 5047.05
+      },
+      {
+        "date": "2026-03-10",
+        "description": "Card payment RAIL TICKETS",
+        "money_out": 23.4,
+        "money_in": null,
+        "balance": 5023.65
+      },
+      {
+        "date": "2026-03-12",
+        "description": "Rent MAPLE COURT HOMES",
+        "money_out": 1150.0,
+        "money_in": null,
+        "balance": 3873.65
+      },
+      {
+        "date": "2026-03-15",
+        "description": "Refund ONLINE BOOKSHOP",
+        "money_out": null,
+        "money_in": 18.99,
+        "balance": 3892.64
+      },
+      {
+        "date": "2026-03-18",
+        "description": "Card payment PHARMACY",
+        "money_out": 12.6,
+        "money_in": null,
+        "balance": 3880.04
+      },
+      {
+        "date": "2026-03-21",
+        "description": "Direct debit MOBILE PHONE",
+        "money_out": 29.0,
+        "money_in": null,
+        "balance": 3851.04
+      },
+      {
+        "date": "2026-03-24",
+        "description": "Cash withdrawal ATM 2231",
+        "money_out": 100.0,
+        "money_in": null,
+        "balance": 3751.04
+      },
+      {
+        "date": "2026-03-27",
+        "description": "Interest",
+        "money_out": null,
+        "money_in": 1.42,
+        "balance": 3752.46
+      },
+      {
+        "date": "2026-03-30",
+        "description": "Card payment CORNER GROCERY",
+        "money_out": 47.85,
+        "money_in": null,
+        "balance": 3704.61
+      }
+    ]
+  },
+  "checks_failed": [],
+  "citations": {
+    "bank": [
+      {
+        "content": "Riverstone Community Bank",
+        "bbox": {
+          "left": 0.0749,
+          "top": 0.0509,
+          "width": 0.4109,
+          "height": 0.0201,
+          "page": 1
+        },
+        "confidence": "low",
+        "score": 0.6
+      }
+    ],
+    "account_holder": [
+      {
+        "content": "Sam Example",
+        "bbox": {
+          "left": 0.1952,
+          "top": 0.1137,
+          "width": 0.1045,
+          "height": 0.0111,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "account_number": [
+      {
+        "content": "***4417",
+        "bbox": {
+          "left": 0.206,
+          "top": 0.1317,
+          "width": 0.0628,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "period_start": [
+      {
+        "content": "2026-03-01",
+        "bbox": {
+          "left": 0.6634,
+          "top": 0.1137,
+          "width": 0.0828,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "low",
+        "score": 0.6
+      }
+    ],
+    "period_end": [
+      {
+        "content": "2026-03-31",
+        "bbox": {
+          "left": 0.774,
+          "top": 0.1137,
+          "width": 0.0822,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "currency": [
+      {
+        "content": "USD",
+        "bbox": {
+          "left": 0.684,
+          "top": 0.1317,
+          "width": 0.0338,
+          "height": 0.0086,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "opening_balance": [
+      {
+        "content": "2,450.00",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.2039,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "closing_balance": [
+      {
+        "content": "3,704.61",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.4912,
+          "width": 0.058,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "low",
+        "score": 0.6
+      }
+    ],
+    "transactions[0].date": [
+      {
+        "content": "2026-03-02",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.2279,
+          "width": 0.0785,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[0].description": [
+      {
+        "content": "Card payment CORNER GROCERY",
+        "bbox": {
+          "left": 0.2181,
+          "top": 0.2279,
+          "width": 0.258,
+          "height": 0.0103,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.954
+      }
+    ],
+    "transactions[0].money_out": [
+      {
+        "content": "64.20",
+        "bbox": {
+          "left": 0.5934,
+          "top": 0.2279,
+          "width": 0.0381,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[0].balance": [
+      {
+        "content": "2,385.80",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.2279,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[1].date": [
+      {
+        "content": "2026-03-03",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.2518,
+          "width": 0.0785,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[1].description": [
+      {
+        "content": "Salary BLUE HERON DESIGN LTD",
+        "bbox": {
+          "left": 0.2181,
+          "top": 0.2518,
+          "width": 0.252,
+          "height": 0.0103,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[1].money_in": [
+      {
+        "content": "3,200.00",
+        "bbox": {
+          "left": 0.7021,
+          "top": 0.2518,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[1].balance": [
+      {
+        "content": "5,585.80",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.2518,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[2].date": [
+      {
+        "content": "2026-03-05",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.2758,
+          "width": 0.0792,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[2].description": [
+      {
+        "content": "Direct debit CITY WATER",
+        "bbox": {
+          "left": 0.2187,
+          "top": 0.2758,
+          "width": 0.1819,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[2].money_out": [
+      {
+        "content": "38.75",
+        "bbox": {
+          "left": 0.5934,
+          "top": 0.2758,
+          "width": 0.0381,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[2].balance": [
+      {
+        "content": "5,547.05",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.2758,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[3].date": [
+      {
+        "content": "2026-03-07",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.2997,
+          "width": 0.0785,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[3].description": [
+      {
+        "content": "Transfer to savings",
+        "bbox": {
+          "left": 0.2181,
+          "top": 0.2997,
+          "width": 0.1317,
+          "height": 0.0103,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[3].money_out": [
+      {
+        "content": "500.00",
+        "bbox": {
+          "left": 0.5934,
+          "top": 0.2997,
+          "width": 0.0465,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[3].balance": [
+      {
+        "content": "5,047.05",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.2997,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[4].date": [
+      {
+        "content": "2026-03-10",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.3236,
+          "width": 0.0785,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[4].description": [
+      {
+        "content": "Card payment RAIL TICKETS",
+        "bbox": {
+          "left": 0.2181,
+          "top": 0.3236,
+          "width": 0.2109,
+          "height": 0.0103,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[4].money_out": [
+      {
+        "content": "23.40",
+        "bbox": {
+          "left": 0.5927,
+          "top": 0.3236,
+          "width": 0.0387,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[4].balance": [
+      {
+        "content": "5,023.65",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.3236,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[5].date": [
+      {
+        "content": "2026-03-12",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.3476,
+          "width": 0.0785,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[5].description": [
+      {
+        "content": "Rent MAPLE COURT HOMES",
+        "bbox": {
+          "left": 0.2187,
+          "top": 0.3476,
+          "width": 0.2145,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[5].money_out": [
+      {
+        "content": "1,150.00",
+        "bbox": {
+          "left": 0.594,
+          "top": 0.3476,
+          "width": 0.0592,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[5].balance": [
+      {
+        "content": "3,873.65",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.3476,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[6].date": [
+      {
+        "content": "2026-03-15",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.3715,
+          "width": 0.0792,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[6].description": [
+      {
+        "content": "Refund ONLINE BOOKSHOP",
+        "bbox": {
+          "left": 0.2187,
+          "top": 0.3715,
+          "width": 0.2109,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[6].money_in": [
+      {
+        "content": "18.99",
+        "bbox": {
+          "left": 0.7027,
+          "top": 0.3715,
+          "width": 0.0375,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[6].balance": [
+      {
+        "content": "3,892.64",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.3715,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[7].date": [
+      {
+        "content": "2026-03-18",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.3955,
+          "width": 0.0785,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[7].description": [
+      {
+        "content": "Card payment PHARMACY",
+        "bbox": {
+          "left": 0.2181,
+          "top": 0.3955,
+          "width": 0.1958,
+          "height": 0.0103,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[7].money_out": [
+      {
+        "content": "12.60",
+        "bbox": {
+          "left": 0.594,
+          "top": 0.3955,
+          "width": 0.0375,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[7].balance": [
+      {
+        "content": "3,880.04",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.3955,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[8].date": [
+      {
+        "content": "2026-03-21",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.4194,
+          "width": 0.0767,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[8].description": [
+      {
+        "content": "Direct debit MOBILE PHONE",
+        "bbox": {
+          "left": 0.2187,
+          "top": 0.4194,
+          "width": 0.206,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[8].money_out": [
+      {
+        "content": "29.00",
+        "bbox": {
+          "left": 0.5927,
+          "top": 0.4194,
+          "width": 0.0387,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[8].balance": [
+      {
+        "content": "3,851.04",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.4194,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[9].date": [
+      {
+        "content": "2026-03-24",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.4434,
+          "width": 0.0785,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[9].description": [
+      {
+        "content": "Cash withdrawal ATM 2231",
+        "bbox": {
+          "left": 0.2181,
+          "top": 0.4434,
+          "width": 0.1909,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[9].money_out": [
+      {
+        "content": "100.00",
+        "bbox": {
+          "left": 0.594,
+          "top": 0.4434,
+          "width": 0.0459,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[9].balance": [
+      {
+        "content": "3,751.04",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.4434,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[10].date": [
+      {
+        "content": "2026-03-27",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.4673,
+          "width": 0.0785,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[10].description": [
+      {
+        "content": "Interest",
+        "bbox": {
+          "left": 0.2187,
+          "top": 0.4673,
+          "width": 0.0508,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[10].money_in": [
+      {
+        "content": "1.42",
+        "bbox": {
+          "left": 0.7027,
+          "top": 0.4673,
+          "width": 0.0284,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[10].balance": [
+      {
+        "content": "3,752.46",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.4673,
+          "width": 0.0598,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[11].date": [
+      {
+        "content": "2026-03-30",
+        "bbox": {
+          "left": 0.0852,
+          "top": 0.4912,
+          "width": 0.0785,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[11].description": [
+      {
+        "content": "Card payment CORNER GROCERY",
+        "bbox": {
+          "left": 0.2181,
+          "top": 0.4912,
+          "width": 0.258,
+          "height": 0.0103,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.954
+      }
+    ],
+    "transactions[11].money_out": [
+      {
+        "content": "47.85",
+        "bbox": {
+          "left": 0.5927,
+          "top": 0.4912,
+          "width": 0.0387,
+          "height": 0.0081,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.925
+      }
+    ],
+    "transactions[11].balance": [
+      {
+        "content": "3,704.61",
+        "bbox": {
+          "left": 0.8169,
+          "top": 0.4912,
+          "width": 0.058,
+          "height": 0.0098,
+          "page": 1
+        },
+        "confidence": "high",
+        "score": 0.954
+      }
+    ]
+  },
+  "warnings": [
+    "transactions.money_out: may be missing a printed value: \"Total money out: 1,965.80\" is printed on page 1, and transactions.money_out is empty",
+    "transactions.money_in: may be missing a printed value: \"Total money in: 3,220.41\" is printed on page 1, and transactions.money_in is empty"
+  ],
+  "cost_usd": 0.006701,
+  "seconds": 46.5
+}
