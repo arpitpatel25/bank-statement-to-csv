@@ -48,6 +48,8 @@ balance and the closing balance with what the statement prints. A misread amount
 - The statement is made up (`make_sample.py` draws it). Try it on your own and open an issue if a row comes out wrong.
 - Pages are sent to the model provider you choose (Anthropic by default). Nothing goes anywhere else.
 
-Related: [invoice to JSON with citations](https://github.com/arpitpatel25/invoice-to-json-with-citations).
+Related: [invoice to JSON with citations](https://github.com/arpitpatel25/invoice-to-json-with-citations),
+[insurance claim form to JSON](https://github.com/arpitpatel25/insurance-claim-form-to-json) (handwriting and ticked boxes),
+[contract key terms with a source for every value](https://gist.github.com/arpitpatel25/ea5f0051aaced483a62077cf681797c6).
 
 Apache-2.0.
