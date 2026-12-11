@@ -52,4 +52,9 @@ Related: [invoice to JSON with citations](https://github.com/arpitpatel25/invoic
 [insurance claim form to JSON](https://github.com/arpitpatel25/insurance-claim-form-to-json) (handwriting and ticked boxes),
 [contract key terms with a source for every value](https://gist.github.com/arpitpatel25/ea5f0051aaced483a62077cf681797c6).
 
+Guides: [bank statements to JSON with Claude](https://readanydoc.com/docs/use-cases/bank-statements-to-json/),
+[Claude skips table rows in long PDFs: find which page lost them](https://readanydoc.com/docs/use-cases/claude-misses-table-rows/),
+[how to check numbers an LLM extracted from a PDF](https://readanydoc.com/docs/use-cases/check-extracted-numbers/).
+
+
 Apache-2.0.
